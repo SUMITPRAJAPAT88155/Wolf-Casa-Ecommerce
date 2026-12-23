@@ -1,0 +1,162 @@
+[
+  {
+    "id": "WC-S01",
+    "name": "Beige Three-Seater Sofa",
+    "cat": "Sofas & Seating",
+    "image": "sofa.webp",
+    "price": 65999,
+    "desc": "A restrained, softly upholstered sofa concept in warm beige for the contemporary living room.",
+    "custom": false,
+    "variants": [
+      "3 Seater",
+      "2 Seater",
+      "4 Seater"
+    ]
+  },
+  {
+    "id": "WC-B01",
+    "name": "Signature Upholstered Bed",
+    "cat": "Beds & Bedroom",
+    "image": "bed.webp",
+    "price": 84999,
+    "desc": "A refined upholstered bed concept with an emphasis on comfort and proportion.",
+    "custom": false,
+    "variants": [
+      "King",
+      "Queen"
+    ]
+  },
+  {
+    "id": "WC-D01",
+    "name": "Black Marble Dining Collection",
+    "cat": "Dining Tables",
+    "image": "dining.webp",
+    "price": 115999,
+    "desc": "A statement dining table concept for refined entertaining.",
+    "custom": false,
+    "variants": [
+      "6 Seater",
+      "4 Seater",
+      "8 Seater"
+    ]
+  },
+  {
+    "id": "WC-S02",
+    "name": "Cream Sofa with Leather Accents",
+    "cat": "Sofas & Seating",
+    "image": "creamsofa.webp",
+    "price": 79999,
+    "desc": "An elegant cream seating concept with contrasting accents and contemporary form.",
+    "custom": false,
+    "variants": [
+      "3 Seater",
+      "2 Seater",
+      "4 Seater"
+    ]
+  },
+  {
+    "id": "WC-O01",
+    "name": "Woven Outdoor Chair",
+    "cat": "Outdoor Furniture",
+    "image": "outdoor.webp",
+    "price": 24999,
+    "desc": "A woven seating concept for garden, terrace and open-air lounge spaces.",
+    "custom": false,
+    "variants": [
+      "Single chair",
+      "Pair"
+    ]
+  },
+  {
+    "id": "WC-B02",
+    "name": "Cream Upholstered Bed Collection",
+    "cat": "Beds & Bedroom",
+    "image": "bed2.webp",
+    "price": 72999,
+    "desc": "Soft neutral tones create a comfortable, timeless bedroom concept.",
+    "custom": false,
+    "variants": [
+      "King",
+      "Queen"
+    ]
+  },
+  {
+    "id": "WC-D02",
+    "name": "Marble Six-Seater Dining Set",
+    "cat": "Dining Tables",
+    "image": "dining2.webp",
+    "price": 98999,
+    "desc": "A marble dining concept with six seats, conceived for relaxed gatherings.",
+    "custom": false,
+    "variants": [
+      "6 Seater",
+      "4 Seater"
+    ]
+  },
+  {
+    "id": "WC-S03",
+    "name": "Beige Four-Seater Sofa",
+    "cat": "Sofas & Seating",
+    "image": "hero.webp",
+    "price": 89999,
+    "desc": "Generous proportions in a warm neutral palette for spacious living rooms.",
+    "custom": false,
+    "variants": [
+      "4 Seater",
+      "3 Seater"
+    ]
+  },
+  {
+    "id": "WC-W01",
+    "name": "Grooved Cream Wardrobe",
+    "cat": "Wardrobes",
+    "image": "wardrobe.webp",
+    "price": 0,
+    "desc": "Bespoke wardrobe concept with vertical detailing. Final dimensions, hardware, finish and pricing depend on your space.",
+    "custom": true,
+    "variants": [
+      "Hinged",
+      "Sliding"
+    ]
+  },
+  {
+    "id": "WC-K01",
+    "name": "Warm Grey Modular Kitchen",
+    "cat": "Modular Kitchen",
+    "image": "kitchen.webp",
+    "price": 0,
+    "desc": "A modern kitchen concept with tailored storage and finishes. Designed and quoted to your exact layout.",
+    "custom": true,
+    "variants": [
+      "L-shaped",
+      "U-shaped",
+      "Straight",
+      "Island"
+    ]
+  },
+  {
+    "id": "WC-O02",
+    "name": "Outdoor Lounge Concept",
+    "cat": "Outdoor Furniture",
+    "image": "outdoor2.webp",
+    "price": 0,
+    "desc": "A curated outdoor lounge concept, configured to suit your terrace or garden.",
+    "custom": true,
+    "variants": [
+      "Lounge",
+      "Complete outdoor set"
+    ]
+  },
+  {
+    "id": "WC-K02",
+    "name": "Walnut Indoor–Outdoor Kitchen",
+    "cat": "Modular Kitchen",
+    "image": "kitchen2.webp",
+    "price": 0,
+    "desc": "Warm wood textures and integrated storage for a bespoke kitchen and living area.",
+    "custom": true,
+    "variants": [
+      "Custom layout"
+    ]
+  }
+]

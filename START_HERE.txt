@@ -1,0 +1,25 @@
+WOLF CASA E-COMMERCE - START HERE
+
+1. ZIP extract karo.
+2. Node.js 24 LTS install karo: https://nodejs.org/
+3. VS Code me WOLF_CASA_ECOMMERCE folder open karo.
+4. Terminal me (Windows PowerShell):
+   Copy-Item .env.example .env
+5. .env file open karo:
+   ADMIN_EMAIL = apna email
+   ADMIN_PASSWORD = apna strong password (kam se kam 12 characters)
+   Ye values secret rakho.
+6. Terminal me:
+   npm run dev
+7. Browser me:
+   Customer: http://localhost:3000
+   Admin:    http://localhost:3000/admin
+8. Admin me apne configured email/password se sign in karo.
+
+Database aur uploaded photos data/ folder me automatically save honge.
+Design/editing ke liye web/ folder. Backend ke liye worker/ aur server/ folders.
+Source me live payment secrets nahi hain. Actual products, prices, GST,
+delivery aur merchant configuration final karne ke baad commercial launch karein.
+Public launch se pehle security aur payment testing bhi required hai.
+
+Detailed setup and independent hosting instructions: README.md
